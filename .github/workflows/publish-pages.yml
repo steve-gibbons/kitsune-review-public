@@ -24,11 +24,6 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - name: Check out publication repository
-        uses: actions/checkout@v4
-        with:
-          ref: main
-
       - name: Download approved package from private source repository
         env:
           GH_TOKEN: ${{ secrets.SOURCE_REPO_TOKEN }}
