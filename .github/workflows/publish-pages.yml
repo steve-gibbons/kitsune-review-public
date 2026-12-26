@@ -29,7 +29,10 @@ jobs:
           GH_TOKEN: ${{ secrets.SOURCE_REPO_TOKEN }}
         run: |
           test -n "$GH_TOKEN" || { echo "SOURCE_REPO_TOKEN secret is required"; exit 1; }
-          gh run download 51872133696 \
+          RUN_ID="$(gh run list --repo steve-gibbons/road-rocket --workflow exterior-shell.yml --branch claude/project-thread-17yoa7 --status success --limit 1 --json databaseId --jq '.[0].databaseId')"
+          test -n "$RUN_ID" || { echo "No successful source build found"; exit 1; }
+          echo "Downloading approved source build $RUN_ID"
+          gh run download "$RUN_ID" \
             --repo steve-gibbons/road-rocket \
             --name kitsune-phase-1-provisional-mesh \
             --dir site
