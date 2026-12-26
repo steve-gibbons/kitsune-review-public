@@ -1,5 +1,5 @@
 name: Publish Kitsune review site
-# Publishes the latest successful source build daily and on manual dispatch; includes the mobile GLB bundle, iPhone viewing guidance, rolling-package study, component-separated assembly, side-glazing styling, front-windscreen surface, and door shut-line styling study.
+# Publishes the latest successful source build daily and on manual dispatch; includes the mobile GLB bundle, iPhone viewing guidance, rolling-package study, component-separated assembly, side-glazing styling, front and rear windscreen surfaces, and door shut-line styling study.
 
 on:
   workflow_dispatch:
