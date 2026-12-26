@@ -1,5 +1,5 @@
 name: Publish Kitsune review site
-# Publishes the latest successful Kitsune source build, including the refined two-seat cabin with reclined teal-insert seats and 0.5 m / 2 m shell-separation studies; the 2 m shell-separation view is the primary review model, to the public iPhone-friendly review site. The published assembly and all inspection USDZs include the accepted teal-insert two-seat seat kit, layered dashboard, and centre-console visual references. The 2 m raised-shell USDZ is the primary inspection link; individual USDZ files are direct Apple Quick Look links, and Actions artifacts remain an implementation detail.
+# Publishes the latest successful Kitsune source build, including the refined two-seat cabin with reclined teal-insert seats and 0.5 m / 2 m shell-separation studies; the 2 m shell-separation view is the primary review model, to the public iPhone-friendly review site. The published assembly and all inspection USDZs include the accepted teal-insert two-seat seat kit, layered dashboard, and centre-console visual references; the 2 m raised-shell view remains the primary cockpit-review download. The 2 m raised-shell USDZ is the primary inspection link; individual USDZ files are direct Apple Quick Look links, and Actions artifacts remain an implementation detail.
 
 on:
   workflow_dispatch:
