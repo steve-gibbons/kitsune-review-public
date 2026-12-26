@@ -42,3 +42,10 @@ The latest USDZ assembly includes a separate front-windscreen surface located fr
 ## Rear-windscreen styling surface
 
 The current assembly includes a separate planar-grid rear glazing study spanning the provisional roof rear-break and deck-transition stations (X=84.0 to 108.5 in). These endpoints are styling assumptions, not Rev F.1 hard points. The surface has no thickness, compound curvature, optical properties, or fit validation. It is independently addressable in the USDZ so its extent and placement can be reviewed separately from the body and front windscreen.
+
+
+## Unified Rev 01 component review
+
+The active Rev 01 viewer and Quick Look link use the component assembly, not the older envelope-only export. The source build emits the USDZ scene and consolidated GLB, OBJ, STL, and orthographic preview from the same component geometry. The USDZ keeps the body, assumed tyre envelopes, side-window skins, front/rear windscreen grids, and door shut-line ribbons as separate mesh components; the interchange formats consolidate those same components. The frozen baseline remains unchanged.
+
+This corrects a previous publication mismatch in which only the assembly USDZ contained the styling components while the Rev 01 browser model and mesh downloads still showed the older envelope-only geometry. The glazing and seam features are still provisional surface studies, not cut body openings or engineered panel gaps. The body remains uncut and tyre envelopes are not clearance-validated.
