@@ -1,5 +1,5 @@
 name: Publish Kitsune review site
-# Triggered publication run after owner authorization
+# Publishes the latest successful source build after each publisher workflow update.
 
 on:
   workflow_dispatch:
