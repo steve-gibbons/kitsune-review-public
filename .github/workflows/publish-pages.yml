@@ -1,4 +1,5 @@
 name: Publish Kitsune review site
+# Triggered publication run after owner authorization
 
 on:
   workflow_dispatch:
