@@ -12,3 +12,8 @@ The workflow downloads the approved generated artifact and deploys its contents 
 
 
 On iPhone/iPad, use the embedded model viewers in Safari or the matching USDZ Quick Look links. GLB is an interchange format for compatible 3D software; iOS Files may display a blank preview for GLB and no dedicated GLB app is included.
+
+
+## Rolling-package envelope study
+
+The review site also publishes a separate Apple Quick Look USDZ study of four provisional tyre-envelope cylinders. It is based on assumed Rev F.1 package references (26 in nominal diameter; 61.5/59.5 in front/rear track; 10.8/12.4 in envelope width). It is not a selected wheel/tire package and does not validate wheel-arch or suspension clearance. Open it from the **Rolling-package envelope study** section on the review page.
