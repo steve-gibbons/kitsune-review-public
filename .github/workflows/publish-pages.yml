@@ -3,6 +3,8 @@ name: Publish Kitsune review site
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '17 12 * * *'
   push:
     branches: [main]
     paths:
