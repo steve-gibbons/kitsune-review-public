@@ -37,3 +37,8 @@ The latest assembly adds separate narrow ribbons for the illustrated front and r
 ## Front-windscreen styling surface
 
 The latest USDZ assembly includes a separate front-windscreen surface located from the Rev F.1 Kitsune cabin hard points: H-point at X=63 in, windscreen base at H−22 in, and header at H+1.5 in. The Z stations come from the current provisional side envelope. The surface is a planar grid with no thickness, compound curvature, optical properties, or fit validation. It is a hard-point-based placement study, not finished glass geometry.
+
+
+## Rear-windscreen styling surface
+
+The current assembly includes a separate planar-grid rear glazing study spanning the provisional roof rear-break and deck-transition stations (X=84.0 to 108.5 in). These endpoints are styling assumptions, not Rev F.1 hard points. The surface has no thickness, compound curvature, optical properties, or fit validation. It is independently addressable in the USDZ so its extent and placement can be reviewed separately from the body and front windscreen.
