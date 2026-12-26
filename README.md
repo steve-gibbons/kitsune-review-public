@@ -1,0 +1,11 @@
+# Kitsune Phase 1 — public review site
+
+This repository publishes only the generated Kitsune Phase 1 review package. The authoritative source, engineering history, and working repository remain private in `steve-gibbons/road-rocket`.
+
+The site is deployed from the latest approved GitHub Actions artifact from the private source repository. It contains provisional design-development geometry, not production CAD.
+
+## One-time setup
+
+Add a repository Actions secret named `SOURCE_REPO_TOKEN`. It must be a fine-grained GitHub personal access token scoped to the private `road-rocket` repository with **Actions: read-only** permission. Then run the **Publish Kitsune review site** workflow from the Actions tab.
+
+The workflow downloads the approved generated artifact and deploys its contents to GitHub Pages. It does not copy source code or engineering history.
