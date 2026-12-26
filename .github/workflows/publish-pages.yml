@@ -1,5 +1,5 @@
 name: Publish Kitsune review site
-# Publishes the latest successful source build daily and on manual dispatch; includes the mobile GLB bundle.
+# Publishes the latest successful source build daily and on manual dispatch; includes the mobile GLB bundle and iPhone viewing guidance.
 
 on:
   workflow_dispatch:
