@@ -32,3 +32,8 @@ The latest component-separated assembly includes two planar side-window styling 
 ## Door shut-line styling study
 
 The latest assembly adds separate narrow ribbons for the illustrated front and rear door shut lines on both sides of the car. These are traces from the Rev 3 side illustration, displayed as distinct components so they can be reviewed independently of the body envelope. They do not define panel gaps, hinges, latches, door openings, or production body-panel geometry. The glazing and shell remain provisional.
+
+
+## Front-windscreen styling surface
+
+The latest USDZ assembly includes a separate front-windscreen surface located from the Rev F.1 Kitsune cabin hard points: H-point at X=63 in, windscreen base at H−22 in, and header at H+1.5 in. The Z stations come from the current provisional side envelope. The surface is a planar grid with no thickness, compound curvature, optical properties, or fit validation. It is a hard-point-based placement study, not finished glass geometry.
