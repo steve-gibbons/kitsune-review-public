@@ -1,5 +1,5 @@
 name: Publish Kitsune review site
-# Publishes the latest successful source build after each publisher workflow update.
+# Publishes the latest successful source build daily and on manual dispatch.
 
 on:
   workflow_dispatch:
