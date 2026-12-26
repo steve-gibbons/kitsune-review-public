@@ -1,5 +1,5 @@
 name: Publish Kitsune review site
-# Publishes the latest successful source build daily and on manual dispatch; includes the mobile GLB bundle, iPhone viewing guidance, rolling-package study, and unified Rev 01 component assembly exports (USDZ, GLB, OBJ, STL, and SVG) for side glazing, front/rear windscreen styling, and door shut-line studies.
+# Publishes the latest successful source build daily and on manual dispatch; includes the mobile GLB bundle, iPhone viewing guidance, rolling-package study, and unified Rev 01 component assembly exports (USDZ, GLB, OBJ, STL, and SVG) for side glazing, front/rear windscreen styling, door shut-line studies, and section-conforming exterior placement.
 
 on:
   workflow_dispatch:
