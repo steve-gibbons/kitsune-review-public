@@ -1,5 +1,5 @@
 name: Publish Kitsune review site
-# Publishes the latest successful source build daily and on manual dispatch; includes the mobile GLB bundle, iPhone viewing guidance, rolling-package study, and unified Rev 01 component assembly exports (USDZ, GLB, OBJ, STL, and SVG) for side glazing, front/rear windscreen styling, door shut-line studies, and section-conforming exterior placement, seam vertex correction, and smooth vertex normals for Quick Look shading; translucent electric-lime body (USD PreviewSurface opacity 0.24) to expose modeled internal tyre envelopes, with violet glazing, blue tyres, and yellow panel seams.
+# Publishes the latest successful Kitsune source build to a public, iPhone-friendly review site. Individual USDZ files are served as direct links for Apple Quick Look; Actions artifacts remain an implementation detail.
 
 on:
   workflow_dispatch:
@@ -31,7 +31,7 @@ jobs:
           GH_TOKEN: ${{ secrets.SOURCE_REPO_TOKEN }}
         run: |
           test -n "$GH_TOKEN" || { echo "SOURCE_REPO_TOKEN secret is required"; exit 1; }
-          RUN_ID="$(gh run list --repo steve-gibbons/road-rocket --workflow exterior-shell.yml --branch claude/project-thread-17yoa7 --status success --limit 1 --json databaseId --jq '.[0].databaseId')"
+          RUN_ID="$(gh run list --repo steve-gibbons/road-rocket --workflow exterior-shell.yml --branch kitsune-selective-shell-inspection --status success --limit 1 --json databaseId --jq '.[0].databaseId')"
           test -n "$RUN_ID" || { echo "No successful source build found"; exit 1; }
           echo "Downloading approved source build $RUN_ID"
           gh run download "$RUN_ID" \
