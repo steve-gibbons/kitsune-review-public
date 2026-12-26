@@ -17,3 +17,8 @@ On iPhone/iPad, use the embedded model viewers in Safari or the matching USDZ Qu
 ## Rolling-package envelope study
 
 The review site also publishes a separate Apple Quick Look USDZ study of four provisional tyre-envelope cylinders. It is based on assumed Rev F.1 package references (26 in nominal diameter; 61.5/59.5 in front/rear track; 10.8/12.4 in envelope width). It is not a selected wheel/tire package and does not validate wheel-arch or suspension clearance. Open it from the **Rolling-package envelope study** section on the review page.
+
+
+## Component-separated assembly
+
+The latest published review package includes `kitsune-phase-1-assembly.usdz`: a single Quick Look scene with the Rev 01 body envelope and four separate assumed tyre-envelope components. The body is uncut and the tyre cylinders overlap it intentionally. This is a visual composition study, not a wheel-arch, suspension, or clearance validation. Open it from the **Component-separated visual assembly** section of the review site.
