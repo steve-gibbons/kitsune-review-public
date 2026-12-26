@@ -29,6 +29,9 @@ The latest published review package includes `kitsune-phase-1-assembly.usdz`: a 
 The latest component-separated assembly includes two planar side-window styling skins traced from the Rev 3 hardtop side illustration. They are separate from the body and use a blue-grey display material. The trace is mapped to the provisional side envelope and is not a calibrated glass design: no thickness, curvature, optical properties, or fit validation is represented. The body envelope remains unchanged.
 
 
+The side-glazing and door-seam traces are now placed against the provisional transverse section at their actual vertical stations, with a small outward offset to keep them visible. This corrects the previous fixed lateral placement, which could bury the traces inside the body envelope. It remains a styling placement correction, not a cut aperture or validated glass surface.
+
+
 ## Door shut-line styling study
 
 The latest assembly adds separate narrow ribbons for the illustrated front and rear door shut lines on both sides of the car. These are traces from the Rev 3 side illustration, displayed as distinct components so they can be reviewed independently of the body envelope. They do not define panel gaps, hinges, latches, door openings, or production body-panel geometry. The glazing and shell remain provisional.
