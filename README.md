@@ -22,3 +22,8 @@ The review site also publishes a separate Apple Quick Look USDZ study of four pr
 ## Component-separated assembly
 
 The latest published review package includes `kitsune-phase-1-assembly.usdz`: a single Quick Look scene with the Rev 01 body envelope and four separate assumed tyre-envelope components. The body is uncut and the tyre cylinders overlap it intentionally. This is a visual composition study, not a wheel-arch, suspension, or clearance validation. Open it from the **Component-separated visual assembly** section of the review site.
+
+
+## Side-glazing styling study
+
+The latest component-separated assembly includes two planar side-window styling skins traced from the Rev 3 hardtop side illustration. They are separate from the body and use a blue-grey display material. The trace is mapped to the provisional side envelope and is not a calibrated glass design: no thickness, curvature, optical properties, or fit validation is represented. The body envelope remains unchanged.
