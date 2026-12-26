@@ -1,0 +1,49 @@
+name: Publish Kitsune review site
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/publish-pages.yml"
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: true
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Check out publication repository
+        uses: actions/checkout@v4
+
+      - name: Download approved package from private source repository
+        env:
+          GH_TOKEN: ${{ secrets.SOURCE_REPO_TOKEN }}
+        run: |
+          test -n "$GH_TOKEN" || { echo "SOURCE_REPO_TOKEN secret is required"; exit 1; }
+          gh run download 51872133696 \
+            --repo steve-gibbons/road-rocket \
+            --name kitsune-phase-1-provisional-mesh \
+            --dir site
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload static site
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
